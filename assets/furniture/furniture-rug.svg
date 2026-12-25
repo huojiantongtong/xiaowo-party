@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" role="img" aria-label="窗边地毯">
+  <g stroke="#D2AC85" stroke-width="4" stroke-linecap="round">
+    <path d="M14 104h-8M14 120h-9M14 136h-7M14 152h-9M14 168h-7M14 184h-8"/>
+    <path d="M546 104h8M546 120h9M546 136h7M546 152h9M546 168h7M546 184h8"/>
+  </g>
+  <rect x="16" y="52" width="528" height="176" rx="88" fill="#D98C6C"/>
+  <rect x="30" y="66" width="500" height="148" rx="74" fill="#F7EAD6"/>
+  <rect x="58" y="84" width="444" height="112" rx="56" fill="none" stroke="#E9C7A8" stroke-width="6"/>
+  <rect x="128" y="108" width="304" height="64" rx="32" fill="#EDD9C0"/>
+  <path d="M280 122l8 10-8 10-8-10 8-10Z" fill="#D98C6C"/>
+  <path d="M246 132l5 6-5 6-5-6 5-6ZM314 132l5 6-5 6-5-6 5-6Z" fill="#A9C0A4"/>
+  <path d="M148 140c8-10 20-12 34-8M428 140c-8-10-20-12-34-8" stroke="#A9C0A4" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

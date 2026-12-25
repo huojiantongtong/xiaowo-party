@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="牛奶">
+  <path d="M34 27h28v12c8 6 10 14 10 22v19a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8V61c0-8 2-16 10-22Z" fill="#FFFDF7" stroke="#A8C7CF" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="34" y="15" width="28" height="13" rx="6" fill="#BFE0E8" stroke="#8EB4BF" stroke-width="3"/>
+  <path d="M29 52h38v11H29Z" fill="#E3F2F5"/>
+  <path d="M48 53c6 8 9 13 6 18-3 5-10 3-11-2-1-4 2-9 5-16Z" fill="#A8C7CF"/>
+  <path d="M31 44c0-5 3-9 6-12" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="38" cy="72" r="3" fill="#D6EAEE"/>
+  <circle cx="57" cy="78" r="2" fill="#D6EAEE"/>
+</svg>

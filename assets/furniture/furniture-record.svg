@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" role="img" aria-label="奶油留声机">
+  <ellipse cx="160" cy="354" rx="128" ry="15" fill="#6B5647" opacity=".10"/>
+  <path d="M156 252c8-40 24-65 56-94" fill="none" stroke="#C99B72" stroke-width="17" stroke-linecap="round"/>
+  <path d="M171 175c-3-48 29-92 98-117 17 63-13 120-68 143-9-6-18-15-30-26Z" fill="#F2C879"/>
+  <path d="M181 168c-3-39 24-77 77-97" fill="none" stroke="#FBE4B4" stroke-width="13" stroke-linecap="round" opacity=".85"/>
+  <path d="M244 59c15 55-10 106-57 129" fill="none" stroke="#DDA955" stroke-width="5" stroke-linecap="round"/>
+  <path d="M225 75c-2 33-15 61-39 81M249 66c3 31-8 61-31 84" fill="none" stroke="#E4B566" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <ellipse cx="160" cy="278" rx="112" ry="25" fill="#E9CAA0"/>
+  <rect x="50" y="266" width="220" height="80" rx="22" fill="#D4A26E"/>
+  <rect x="63" y="277" width="194" height="54" rx="14" fill="#F3DFC1"/>
+  <ellipse cx="160" cy="272" rx="80" ry="22" fill="#FFF7EB"/>
+  <ellipse cx="160" cy="272" rx="60" ry="15" fill="#5D4B41"/>
+  <ellipse cx="160" cy="272" rx="47" ry="11" fill="none" stroke="#88705F" stroke-width="2"/>
+  <ellipse cx="160" cy="272" rx="14" ry="4" fill="#F3C978"/>
+  <circle cx="88" cy="304" r="7" fill="#E68A63"/>
+  <circle cx="232" cy="304" r="7" fill="#E68A63"/>
+  <path d="M271 286c17 2 22 15 15 24-4 5-9 5-14 3" fill="none" stroke="#9A7252" stroke-width="5" stroke-linecap="round"/>
+  <rect x="77" y="341" width="28" height="15" rx="7" fill="#B98A62"/>
+  <rect x="215" y="341" width="28" height="15" rx="7" fill="#B98A62"/>
+  <path d="M81 108l3 8 8 3-8 3-3 8-3-8-8-3 8-3 3-8Z" fill="#F3C978"/>
+  <circle cx="256" cy="171" r="5" fill="#A9C0A4"/>
+</svg>

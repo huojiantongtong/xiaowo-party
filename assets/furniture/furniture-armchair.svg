@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" role="img" aria-label="陶土单人沙发">
+  <ellipse cx="160" cy="322" rx="112" ry="15" fill="#6B5647" opacity=".10"/>
+  <rect x="82" y="262" width="20" height="54" rx="10" fill="#8A6347"/>
+  <rect x="218" y="262" width="20" height="54" rx="10" fill="#8A6347"/>
+  <rect x="52" y="52" width="216" height="190" rx="58" fill="#D98C6C"/>
+  <rect x="76" y="78" width="168" height="128" rx="44" fill="#E7A98D"/>
+  <rect x="30" y="142" width="58" height="146" rx="29" fill="#C97C5C"/>
+  <rect x="232" y="142" width="58" height="146" rx="29" fill="#C97C5C"/>
+  <rect x="70" y="196" width="180" height="84" rx="28" fill="#EDB296"/>
+  <g transform="rotate(-7 123 176)">
+    <rect x="82" y="138" width="82" height="76" rx="24" fill="#A9C0A4"/>
+    <path d="M104 190c8-12 18-18 34-20M104 190c14-2 26-2 38 2" stroke="#8DAE8A" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(7 207 168)">
+    <rect x="170" y="132" width="74" height="74" rx="22" fill="#F3C978"/>
+    <circle cx="207" cy="169" r="5" fill="#E7B85F"/>
+  </g>
+  <path d="M88 202c22 14 47 18 73 18s51-4 72-18" fill="none" stroke="#D98E70" stroke-width="3" opacity=".7"/>
+</svg>

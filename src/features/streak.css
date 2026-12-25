@@ -1,0 +1,979 @@
+.streak-page {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* ---------- 顶部介绍 ---------- */
+.streak-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 24px;
+  padding: 6px 4px 24px;
+}
+
+.streak-hero-copy {
+  flex: 1 1 520px;
+  min-width: 0;
+}
+
+.streak-hero h1 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 800;
+  line-height: 1.17;
+  letter-spacing: 0.01em;
+}
+
+.streak-accent {
+  color: var(--clay-deep);
+}
+
+.streak-hero-sub {
+  max-width: 680px;
+  margin: 12px 0 0;
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.streak-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 14px;
+}
+
+.streak-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+  color: var(--ink-soft);
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.streak-stat b {
+  color: var(--ink-strong);
+  font-size: 12.5px;
+  font-weight: 800;
+}
+
+.streak-stat-clay {
+  border-color: transparent;
+  background: var(--clay-soft);
+  color: #a65336;
+}
+
+.streak-stat-clay b {
+  color: #914329;
+}
+
+.streak-stat-honey {
+  border-color: transparent;
+  background: var(--honey-soft);
+  color: #8e6c2e;
+}
+
+.streak-stat-sage {
+  border-color: transparent;
+  background: var(--sage-soft);
+  color: #5f7e61;
+}
+
+/* 贴纸相框式的小插图 */
+.streak-hero-art {
+  position: relative;
+  flex: 0 0 220px;
+  width: 220px;
+  height: 168px;
+}
+
+.streak-art-halo {
+  position: absolute;
+  inset: 8px 24px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(243, 201, 120, 0.4), rgba(243, 201, 120, 0) 68%);
+}
+
+.streak-art-card {
+  position: absolute;
+  top: 18px;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  width: 132px;
+  padding: 16px 10px 10px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--card);
+  box-shadow: var(--shadow-md);
+  transform: translateX(-50%) rotate(-4deg);
+}
+
+.streak-art-tape {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  width: 52px;
+  height: 16px;
+  border-radius: 3px;
+  background: rgba(243, 201, 120, 0.62);
+  transform: translateX(-50%) rotate(3deg);
+}
+
+.streak-art-card img {
+  display: block;
+  width: 74px;
+  height: 74px;
+}
+
+.streak-art-caption {
+  color: var(--ink-soft);
+  font-size: 9.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.streak-art-chip {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+}
+
+.streak-art-chip img {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.streak-art-star {
+  top: 22px;
+  left: 10px;
+  transform: rotate(-12deg);
+}
+
+.streak-art-coupon {
+  right: 8px;
+  bottom: 22px;
+  transform: rotate(10deg);
+}
+
+.streak-art-dot {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.streak-art-dot-one {
+  right: 28px;
+  top: 16px;
+  width: 10px;
+  height: 10px;
+  background: var(--clay);
+  opacity: 0.6;
+}
+
+.streak-art-dot-two {
+  left: 34px;
+  bottom: 10px;
+  width: 8px;
+  height: 8px;
+  background: var(--sage);
+  opacity: 0.6;
+}
+
+/* ---------- 主体布局 ---------- */
+.streak-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(280px, 0.85fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.streak-round {
+  min-width: 0;
+  padding: 20px;
+  border-radius: 28px;
+}
+
+.streak-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.streak-summary,
+.streak-rules {
+  min-width: 0;
+  padding: 18px;
+  border-radius: 26px;
+}
+
+.streak-round-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.streak-round-head .section-kicker,
+.streak-summary-head .section-kicker,
+.streak-rules .section-kicker,
+.streak-rewards-head .section-kicker {
+  margin-bottom: 3px;
+  font-size: 9.5px;
+}
+
+.streak-round-head h2,
+.streak-summary-head h2,
+.streak-rules h2 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.streak-cycle-pill {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--honey-soft);
+  color: #8e6c2e;
+  font-size: 10.5px;
+  font-weight: 800;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.streak-progress-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 14px 0 18px;
+  color: var(--ink-soft);
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.streak-progress-bar {
+  position: relative;
+  flex: 1;
+  height: 7px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--paper-deep);
+}
+
+.streak-progress-bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--honey), var(--clay));
+  transition: width 0.35s ease;
+}
+
+/* 7 天进度轨道 */
+.streak-track {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.streak-track::before {
+  content: "";
+  position: absolute;
+  top: 17px;
+  left: 8%;
+  right: 8%;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--paper-deep);
+}
+
+.streak-day {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+}
+
+.streak-day-node {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 2px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--card);
+  box-shadow: 0 2px 6px rgba(107, 86, 71, 0.06);
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.streak-day-node svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+}
+
+.streak-day.is-reached .streak-day-node {
+  border-color: var(--clay-deep);
+  background: var(--clay);
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(210, 116, 78, 0.22);
+}
+
+.streak-day.is-today .streak-day-node {
+  box-shadow: 0 0 0 4px var(--honey-soft), 0 0 0 5px var(--honey), 0 4px 10px rgba(210, 116, 78, 0.18);
+}
+
+.streak-day.has-reward:not(.is-reached) .streak-day-node {
+  border-color: var(--honey);
+}
+
+.streak-day-label {
+  color: var(--ink-soft);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.streak-day.is-reached .streak-day-label {
+  color: var(--ink);
+}
+
+.streak-day.is-today .streak-day-label {
+  color: var(--clay-deep);
+  font-weight: 800;
+}
+
+.streak-day-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  max-width: 100%;
+  min-height: 21px;
+  padding: 1px 6px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink-faint);
+  font-size: 8.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.streak-day-tag img {
+  display: block;
+  width: 11px;
+  height: 11px;
+}
+
+.streak-day-tag.is-plain {
+  visibility: hidden;
+}
+
+.streak-day-tag.is-claimable {
+  background: var(--clay-soft);
+  color: #a65336;
+}
+
+.streak-day-tag.is-claimed {
+  background: var(--sage-soft);
+  color: #5f7e61;
+}
+
+.streak-day-tag.is-locked {
+  background: var(--paper);
+  color: var(--ink-faint);
+}
+
+/* 今日提示 */
+.streak-today {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0 22px;
+  padding: 12px 14px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 18px;
+  background: var(--card-soft);
+}
+
+.streak-today.is-start {
+  background: var(--honey-soft);
+  border-color: rgba(243, 201, 120, 0.6);
+}
+
+.streak-today.is-pending {
+  background: var(--honey-soft);
+  border-color: rgba(243, 201, 120, 0.65);
+}
+
+.streak-today.is-done {
+  background: var(--sage-soft);
+  border-color: rgba(124, 156, 125, 0.3);
+}
+
+.streak-today-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--clay-deep);
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.streak-today-icon img {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+
+.streak-today-icon svg {
+  display: block;
+  width: 19px;
+  height: 19px;
+}
+
+.streak-today-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.streak-today-copy strong {
+  display: block;
+  color: var(--ink-strong);
+  font-size: 12.5px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.streak-today-copy p {
+  margin: 2px 0 0;
+  color: var(--ink-soft);
+  font-size: 10.5px;
+  line-height: 1.7;
+}
+
+.streak-go-btn {
+  flex: 0 0 auto;
+}
+
+/* 本轮奖励卡片 */
+.streak-rewards {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.streak-rewards-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.streak-rewards-head h3 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.streak-rewards-hint {
+  max-width: 55%;
+  color: var(--ink-faint);
+  font-size: 9.5px;
+  line-height: 1.6;
+  text-align: right;
+}
+
+.streak-rewards-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.streak-reward {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--card-soft);
+  transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.streak-reward.is-locked {
+  background: rgba(251, 246, 236, 0.7);
+}
+
+.streak-reward.is-claimable {
+  border-color: rgba(230, 138, 99, 0.65);
+  background: linear-gradient(150deg, #fffdf8, #fdf1df);
+  box-shadow: 0 8px 18px rgba(210, 116, 78, 0.1);
+}
+
+.streak-reward.is-claimed {
+  border-color: rgba(124, 156, 125, 0.25);
+  background: var(--sage-soft);
+}
+
+.streak-reward-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+}
+
+.streak-reward-day {
+  color: var(--ink-soft);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.streak-reward-day b {
+  color: var(--ink-strong);
+  font-size: 12px;
+}
+
+.streak-reward-state {
+  color: var(--ink-faint);
+  font-size: 9.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.streak-reward.is-claimable .streak-reward-state {
+  color: var(--clay-deep);
+}
+
+.streak-reward-gifts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  min-height: 48px;
+  align-content: flex-start;
+}
+
+.streak-gift {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 7px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink-soft);
+  font-size: 9.5px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.streak-gift img {
+  display: block;
+  width: 15px;
+  height: 15px;
+}
+
+.streak-gift b {
+  color: var(--ink-strong);
+  font-weight: 800;
+}
+
+.streak-gift-none {
+  color: var(--ink-faint);
+}
+
+.streak-claim-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+  min-height: 32px;
+  padding: 7px 8px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.streak-claim-btn svg {
+  display: block;
+  width: 15px;
+  height: 15px;
+}
+
+.streak-claim-btn.is-locked {
+  border-color: var(--line);
+  background: var(--card);
+  color: var(--ink-faint);
+  opacity: 1;
+  cursor: default;
+}
+
+.streak-claim-btn.is-claimed {
+  border-color: transparent;
+  background: var(--sage-soft);
+  color: #5f7e61;
+  opacity: 1;
+  cursor: default;
+}
+
+.streak-claim-btn:not(.is-locked):not(.is-claimed):disabled {
+  cursor: default;
+}
+
+.streak-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 12px;
+  padding: 14px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 18px;
+  background: var(--paper);
+}
+
+.streak-notice.is-warn {
+  border-color: rgba(210, 116, 78, 0.4);
+  background: var(--danger-bg);
+}
+
+.streak-notice-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.streak-notice-icon img {
+  display: block;
+  width: 26px;
+  height: 26px;
+}
+
+.streak-notice strong {
+  color: var(--ink-strong);
+  font-size: 11.5px;
+  font-weight: 800;
+}
+
+.streak-notice p {
+  margin: 3px 0 0;
+  color: var(--ink-soft);
+  font-size: 10.5px;
+  line-height: 1.75;
+}
+
+/* 右侧概况 */
+.streak-summary-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.streak-summary-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: var(--honey-soft);
+}
+
+.streak-summary-icon img {
+  display: block;
+  width: 27px;
+  height: 27px;
+}
+
+.streak-summary-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.streak-summary-number {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+  color: var(--clay-deep);
+  line-height: 1;
+}
+
+.streak-summary-number strong {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 0.95;
+}
+
+.streak-summary-number span {
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.streak-summary-main p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 10.5px;
+  line-height: 1.6;
+}
+
+.streak-summary-main p span {
+  color: var(--ink-faint);
+  font-size: 9.5px;
+}
+
+.streak-facts {
+  margin: 0;
+  padding: 0;
+}
+
+.streak-facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-top: 1px dashed var(--line);
+}
+
+.streak-facts dt {
+  color: var(--ink-faint);
+  font-size: 10.5px;
+}
+
+.streak-facts dd {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 10.5px;
+  font-weight: 700;
+  text-align: right;
+}
+
+.streak-facts dd.is-done {
+  color: var(--sage-deep);
+}
+
+.streak-facts dd.is-pending {
+  color: var(--clay-deep);
+}
+
+.streak-rule-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.streak-rule-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.streak-rule-num {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--honey-soft);
+  color: #8e6c2e;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.streak-rule-list strong {
+  display: block;
+  color: var(--ink-strong);
+  font-size: 11.5px;
+  font-weight: 800;
+  line-height: 1.55;
+}
+
+.streak-rule-list p {
+  margin: 2px 0 0;
+  color: var(--ink-soft);
+  font-size: 10.5px;
+  line-height: 1.75;
+}
+
+@media (max-width: 980px) {
+  .streak-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .streak-hero {
+    padding-bottom: 18px;
+  }
+
+  .streak-hero-art {
+    display: none;
+  }
+
+  .streak-round,
+  .streak-summary,
+  .streak-rules {
+    padding: 16px;
+    border-radius: 24px;
+  }
+
+  .streak-hero h1 {
+    font-size: 34px;
+  }
+
+  .streak-hero-sub {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .streak-track {
+    gap: 3px;
+  }
+
+  .streak-track::before {
+    top: 15px;
+  }
+
+  .streak-day-node {
+    width: 30px;
+    height: 30px;
+    font-size: 11px;
+  }
+
+  .streak-day-node svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .streak-day-label {
+    font-size: 9px;
+  }
+
+  .streak-day-tag {
+    padding: 1px 4px;
+    font-size: 8px;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .streak-day-tag img {
+    display: none;
+  }
+
+  .streak-rewards-head {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .streak-rewards-hint {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .streak-rewards-list {
+    grid-template-columns: 1fr;
+  }
+
+  .streak-reward {
+    gap: 7px;
+  }
+
+  .streak-reward-gifts {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 430px) {
+  .streak-hero h1 {
+    font-size: 31px;
+  }
+
+  .streak-today {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 12px;
+  }
+
+  .streak-today-copy {
+    flex-basis: calc(100% - 42px);
+  }
+
+  .streak-go-btn {
+    margin-left: 42px;
+  }
+
+  .streak-cycle-pill {
+    padding: 3px 8px;
+    font-size: 10px;
+  }
+
+  .streak-round-head h2,
+  .streak-summary-head h2,
+  .streak-rules h2 {
+    font-size: 19px;
+  }
+}

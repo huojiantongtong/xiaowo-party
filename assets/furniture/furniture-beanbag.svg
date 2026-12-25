@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290" role="img" aria-label="莓果懒人沙发">
+  <ellipse cx="180" cy="270" rx="132" ry="15" fill="#6B5647" opacity=".10"/>
+  <path d="M46 225C25 186 42 112 99 91 128 54 235 52 270 92 322 105 340 167 316 220 299 256 241 270 180 270 111 270 67 256 46 225Z" fill="#E58396"/>
+  <path d="M97 120c41-34 112-41 168-2 17 12 25 28 15 35-15 11-44-9-86-9-50 0-77 24-98 12-11-6-8-25 1-36Z" fill="#F3A9B8" opacity=".8"/>
+  <path d="M180 74c-14-31-8-56 13-67 14 23 10 48-3 68" fill="#9DB89A"/>
+  <path d="M186 73c15-23 32-33 51-30-4 20-23 34-47 39" fill="#AFC8A9"/>
+  <path d="M182 77c0-17-9-32-24-41" fill="none" stroke="#7C9C7D" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="180" cy="168" r="17" fill="#CB6B82"/>
+  <circle cx="180" cy="168" r="8" fill="#F3C978"/>
+  <path d="M88 205c17 12 36 17 58 17M214 222c17-2 32-9 45-20" fill="none" stroke="#CC7387" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  <ellipse cx="112" cy="160" rx="5" ry="8" fill="#F9DFD0" opacity=".9" transform="rotate(-22 112 160)"/>
+  <ellipse cx="243" cy="157" rx="4" ry="7" fill="#F9DFD0" opacity=".9" transform="rotate(20 243 157)"/>
+</svg>

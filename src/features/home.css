@@ -1,0 +1,214 @@
+.home-page {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+/* 主界面的房间背景；其他页面保持原来的纸色背景 */
+body.home-route {
+  background:
+    linear-gradient(180deg, rgba(250, 243, 231, 0.52) 0%, rgba(250, 243, 231, 0.42) 38%, rgba(250, 243, 231, 0.86) 90%, #faf3e7 100%),
+    url("../../assets/ui/home-background.svg") center 36% / cover no-repeat,
+    var(--paper);
+}
+
+.home-hero {
+  padding: 8px 4px 24px;
+}
+
+.home-hero h1 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: clamp(34px, 4.8vw, 56px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 0 rgba(255, 253, 248, 0.5);
+}
+
+.home-sub {
+  max-width: 600px;
+  margin: 14px 0 0;
+  color: #6f5f51;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.home-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 16px;
+}
+
+.home-meta-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border: 1px solid rgba(237, 224, 206, 0.85);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.84);
+  color: var(--ink-soft);
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.home-meta-count {
+  border-color: transparent;
+  background: rgba(250, 240, 216, 0.92);
+  color: #8e6c2e;
+}
+
+/* ---------- 直接摆在背景上的图标 ---------- */
+.home-menu {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: start;
+  justify-items: center;
+  gap: 18px;
+  margin: 8px 0 0;
+  padding: 10px 0 8px;
+}
+
+.menu-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-width: 0;
+  padding: 10px 6px 14px;
+  border-radius: 28px;
+  color: var(--ink-strong);
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.2s ease;
+}
+
+.menu-item:hover {
+  transform: translateY(-6px);
+}
+
+.menu-item:active {
+  transform: translateY(-2px) scale(0.98);
+}
+
+.menu-icon {
+  display: grid;
+  place-items: center;
+  width: clamp(88px, 9vw, 124px);
+  aspect-ratio: 1;
+  border-radius: 32%;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.68), 0 12px 26px rgba(120, 90, 60, 0.16);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu-item:hover .menu-icon {
+  transform: rotate(-3deg) scale(1.04);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.72), 0 18px 34px rgba(120, 90, 60, 0.2);
+}
+
+.menu-icon img {
+  display: block;
+  width: 78%;
+  height: 78%;
+}
+
+.menu-label {
+  color: var(--ink-strong);
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-align: center;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.55), 0 2px 12px rgba(250, 243, 231, 0.75);
+}
+
+.menu-tint-checkin {
+  background: linear-gradient(145deg, #fff5e0, #fbe3b9);
+}
+
+.menu-tint-room {
+  background: linear-gradient(145deg, #f1f6ec, #ddebd8);
+}
+
+.menu-tint-game {
+  background: linear-gradient(145deg, #edf6f8, #d6e9ed);
+}
+
+.menu-tint-journal {
+  background: linear-gradient(145deg, #fdefe7, #f9dbcb);
+}
+
+.menu-tint-streak {
+  background: linear-gradient(145deg, #fcf1de, #f7dfb4);
+}
+
+.home-hint {
+  display: table;
+  margin: 24px auto 0;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.7);
+  color: var(--ink-soft);
+  font-size: 10.5px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .home-menu {
+    gap: 14px 8px;
+  }
+}
+
+@media (max-width: 680px) {
+  body.home-route {
+    background:
+      linear-gradient(180deg, rgba(250, 243, 231, 0.58) 0%, rgba(250, 243, 231, 0.5) 34%, rgba(250, 243, 231, 0.9) 88%, #faf3e7 100%),
+      url("../../assets/ui/home-background.svg") 62% 30% / cover no-repeat,
+      var(--paper);
+  }
+
+  .home-hero {
+    padding: 2px 2px 18px;
+  }
+
+  .home-hero h1 {
+    font-size: 36px;
+  }
+
+  .home-sub {
+    margin-top: 10px;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .home-menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px 16px;
+    padding: 8px 0 6px;
+  }
+
+  .menu-item {
+    width: clamp(88px, 25vw, 150px);
+    gap: 10px;
+    padding: 8px 4px 12px;
+  }
+
+  .menu-icon {
+    width: clamp(78px, 20vw, 104px);
+    border-radius: 28px;
+  }
+
+  .menu-label {
+    font-size: 13.5px;
+  }
+
+  .home-hint {
+    margin-top: 18px;
+  }
+}

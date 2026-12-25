@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="兑换券">
+  <defs>
+    <mask id="notch">
+      <rect width="64" height="64" fill="#fff"/>
+      <circle cx="6" cy="32" r="6" fill="#000"/>
+      <circle cx="58" cy="32" r="6" fill="#000"/>
+    </mask>
+  </defs>
+  <g mask="url(#notch)">
+    <rect x="6" y="17" width="52" height="30" rx="8" fill="#F2B48F"/>
+    <rect x="6" y="17" width="52" height="30" rx="8" fill="none" stroke="#D98C6C" stroke-width="2"/>
+  </g>
+  <path d="M39 19v26" stroke="#FFFDF7" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+  <path d="M24 27c-2-2-6-1-6 2 0 3 6 6 6 6s6-3 6-6c0-3-4-4-6-2Z" fill="#FFF7EB"/>
+  <path d="M48 27l1.2 3.8L53 32l-3.8 1.2L48 37l-1.2-3.8L43 32l3.8-1.2L48 27Z" fill="#FFF7EB"/>
+</svg>

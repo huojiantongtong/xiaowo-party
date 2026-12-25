@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 440" role="img" aria-label="藤编穿衣镜">
+  <ellipse cx="130" cy="424" rx="94" ry="12" fill="#6B5647" opacity=".10"/>
+  <path d="M78 328 58 420M182 328l20 92" stroke="#B98A62" stroke-width="11" stroke-linecap="round"/>
+  <ellipse cx="130" cy="204" rx="92" ry="168" fill="#D6A46B"/>
+  <ellipse cx="130" cy="204" rx="81" ry="155" fill="#F1DBB8"/>
+  <ellipse cx="130" cy="204" rx="72" ry="144" fill="none" stroke="#E5C391" stroke-width="8" stroke-dasharray="9 8" stroke-linecap="round" opacity=".9"/>
+  <ellipse cx="130" cy="204" rx="62" ry="132" fill="#C7E2E4"/>
+  <ellipse cx="130" cy="204" rx="62" ry="132" fill="none" stroke="#A88B68" stroke-width="4"/>
+  <path d="M95 150c12-35 34-60 65-79" fill="none" stroke="#F7FCFC" stroke-width="9" stroke-linecap="round" opacity=".8"/>
+  <path d="M92 242c6 24 20 48 41 65" fill="none" stroke="#F7FCFC" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+  <path d="M158 155l4 10 10 4-10 4-4 10-4-10-10-4 10-4 4-10Z" fill="#F3C978" opacity=".9"/>
+  <circle cx="130" cy="42" r="9" fill="#F3C978"/>
+  <path d="M130 42v20" stroke="#C99B72" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="130" cy="425" rx="57" ry="9" fill="#C99B72"/>
+</svg>

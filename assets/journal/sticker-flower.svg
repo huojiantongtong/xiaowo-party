@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="花朵贴纸">
+  <g fill="#F7B9C1" stroke="#FFFDF8" stroke-width="5" stroke-linejoin="round">
+    <ellipse cx="48" cy="24" rx="14" ry="20"/>
+    <ellipse cx="48" cy="24" rx="14" ry="20" transform="rotate(72 48 48)"/>
+    <ellipse cx="48" cy="24" rx="14" ry="20" transform="rotate(144 48 48)"/>
+    <ellipse cx="48" cy="24" rx="14" ry="20" transform="rotate(216 48 48)"/>
+    <ellipse cx="48" cy="24" rx="14" ry="20" transform="rotate(288 48 48)"/>
+  </g>
+  <circle cx="48" cy="48" r="12" fill="#F3C978" stroke="#FFFDF8" stroke-width="4"/>
+  <circle cx="44" cy="44" r="3" fill="#F9E2AA"/>
+  <path d="M66 74c9-3 17 0 21 9-9 3-17 0-21-9Z" fill="#A9C0A4" stroke="#FFFDF8" stroke-width="3" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,272 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="room-svg" viewBox="0 0 1000 620" role="img" aria-labelledby="roomTitle roomDesc">
+            <title id="roomTitle">小窝的空房间</title>
+            <desc id="roomDesc">暖色小窝的空房间：木窗、窗帘、彩灯、挂画和木地板，等待主人摆放家具。</desc>
+            <style>
+.cloud-a{animation:drift 15s ease-in-out infinite alternate}
+.cloud-b{animation:drift 22s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translateX(-9px)}to{transform:translateX(9px)}}
+.rain-sheet{animation:rainFall .85s linear infinite}
+@keyframes rainFall{to{transform:translateY(36px)}}
+.star{animation:twinkle 3.6s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.3}50%{opacity:1}}
+.flame{animation:flicker 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes flicker{0%,100%{transform:scaleY(1);opacity:.95}50%{transform:scaleY(1.12);opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+            <defs>
+              <linearGradient id="skyDay" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#BFE2E6"/>
+                <stop offset=".62" stop-color="#E7EFE9"/>
+                <stop offset="1" stop-color="#F9EEDC"/>
+              </linearGradient>
+              <linearGradient id="skyDusk" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#F5B694"/>
+                <stop offset=".5" stop-color="#EAA4A0"/>
+                <stop offset="1" stop-color="#B18DA8"/>
+              </linearGradient>
+              <linearGradient id="skyNight" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#24324B"/>
+                <stop offset=".55" stop-color="#3A4C69"/>
+                <stop offset="1" stop-color="#53657F"/>
+              </linearGradient>
+              <radialGradient id="lampGlow">
+                <stop offset="0" stop-color="#FFE4A8" stop-opacity=".95"/>
+                <stop offset=".4" stop-color="#FFD98A" stop-opacity=".42"/>
+                <stop offset="1" stop-color="#FFD98A" stop-opacity="0"/>
+              </radialGradient>
+              <pattern id="wallDot" width="46" height="46" patternUnits="userSpaceOnUse">
+                <circle cx="12" cy="12" r="2.2" fill="#E9DBC5"/>
+              </pattern>
+              <pattern id="rainPat" width="18" height="36" patternUnits="userSpaceOnUse">
+                <line x1="4" y1="0" x2="10" y2="16" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+                <line x1="14" y1="20" x2="18" y2="32" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".4"/>
+              </pattern>
+              <clipPath id="winClip">
+                <rect x="516" y="74" width="268" height="243" rx="17"/>
+              </clipPath>
+              <clipPath id="catBodyClip">
+                <ellipse cx="158" cy="136" rx="93" ry="40"/>
+              </clipPath>
+            </defs>
+
+            <!-- wall & floor -->
+            <rect x="0" y="0" width="1000" height="424" fill="#F6EDDF"/>
+            <rect x="0" y="0" width="1000" height="424" fill="url(#wallDot)"/>
+            <rect x="0" y="440" width="1000" height="180" fill="#E4C6A2"/>
+            <g fill="#DEC09B" opacity=".65">
+              <rect x="0" y="440" width="280" height="60"/>
+              <rect x="560" y="440" width="320" height="60"/>
+              <rect x="160" y="500" width="360" height="68"/>
+              <rect x="760" y="500" width="240" height="68"/>
+              <rect x="0" y="568" width="220" height="52"/>
+              <rect x="460" y="568" width="340" height="52"/>
+            </g>
+            <g stroke="#D5B48D" stroke-width="2" opacity=".75">
+              <line x1="0" y1="500" x2="1000" y2="500"/>
+              <line x1="0" y1="568" x2="1000" y2="568"/>
+              <line x1="280" y1="440" x2="280" y2="500"/>
+              <line x1="560" y1="440" x2="560" y2="500"/>
+              <line x1="160" y1="500" x2="160" y2="568"/>
+              <line x1="520" y1="500" x2="520" y2="568"/>
+              <line x1="760" y1="500" x2="760" y2="568"/>
+              <line x1="220" y1="568" x2="220" y2="620"/>
+              <line x1="460" y1="568" x2="460" y2="620"/>
+              <line x1="800" y1="568" x2="800" y2="620"/>
+            </g>
+            <rect x="0" y="424" width="1000" height="18" fill="#FBF3E5"/>
+            <rect x="0" y="441" width="1000" height="3" fill="#D8BE9B" opacity=".55"/>
+
+            <!-- window -->
+            <g id="window">
+              <rect x="500" y="58" width="300" height="275" rx="26" fill="#C99B72"/>
+              <rect x="512" y="70" width="276" height="251" rx="20" fill="#FFFAF0"/>
+              <g clip-path="url(#winClip)">
+                <g class="sky sky-day" style="opacity:1">
+                  <rect x="516" y="74" width="268" height="243" fill="url(#skyDay)"/>
+                  <circle cx="722" cy="132" r="46" fill="#FFE3A3" opacity=".22"/>
+                  <circle cx="722" cy="132" r="29" fill="#FFE3A3"/>
+                  <g class="cloud cloud-a" fill="#FFFDF7" opacity=".92">
+                    <ellipse cx="575" cy="138" rx="34" ry="12"/>
+                    <ellipse cx="596" cy="127" rx="22" ry="16"/>
+                    <ellipse cx="555" cy="128" rx="18" ry="11"/>
+                  </g>
+                  <g class="cloud cloud-b" fill="#FFFDF7" opacity=".8">
+                    <ellipse cx="660" cy="172" rx="26" ry="9"/>
+                    <ellipse cx="676" cy="164" rx="15" ry="11"/>
+                    <ellipse cx="645" cy="165" rx="13" ry="8"/>
+                  </g>
+                  <path d="M516 305c44-27 90-27 134 0H516Z" fill="#B7CDAF"/>
+                  <path d="M640 309c38-25 92-23 144 0v8H640Z" fill="#A6C0A0"/>
+                  <g>
+                    <rect x="548" y="284" width="40" height="33" fill="#F0DCC1"/>
+                    <path d="M542 285 568 263 594 285Z" fill="#D98C6C"/>
+                    <rect x="564" y="296" width="9" height="11" rx="1.5" fill="#B98A62"/>
+                    <rect x="600" y="290" width="30" height="27" fill="#F5E4CC"/>
+                    <path d="M596 291 615 273 634 291Z" fill="#C97C5C"/>
+                    <rect x="610" y="298" width="7" height="9" fill="#B98A62"/>
+                    <rect x="690" y="286" width="42" height="31" fill="#EED9BC"/>
+                    <path d="M684 287 711 265 738 287Z" fill="#D98C6C"/>
+                    <rect x="708" y="299" width="9" height="11" fill="#B98A62"/>
+                    <circle cx="646" cy="300" r="16" fill="#8FAF8B"/>
+                    <rect x="643" y="309" width="6" height="8" fill="#A97854"/>
+                    <circle cx="748" cy="288" r="17" fill="#95B492"/>
+                    <rect x="745" y="300" width="6" height="17" fill="#A97854"/>
+                  </g>
+                </g>
+
+                <g class="sky sky-dusk" style="display:none">
+                  <rect x="516" y="74" width="268" height="243" fill="url(#skyDusk)"/>
+                  <circle cx="640" cy="232" r="52" fill="#FFD6A0" opacity=".2"/>
+                  <circle cx="640" cy="232" r="34" fill="#FFD6A0"/>
+                  <g class="cloud cloud-a" fill="#FFE2D2" opacity=".75">
+                    <ellipse cx="580" cy="140" rx="36" ry="11"/>
+                    <ellipse cx="602" cy="130" rx="22" ry="15"/>
+                    <ellipse cx="558" cy="131" rx="17" ry="10"/>
+                  </g>
+                  <g class="cloud cloud-b" fill="#FFE2D2" opacity=".55">
+                    <ellipse cx="690" cy="164" rx="28" ry="9"/>
+                    <ellipse cx="708" cy="157" rx="15" ry="11"/>
+                  </g>
+                  <path d="M516 305c44-27 90-27 134 0H516Z" fill="#A18E9D"/>
+                  <path d="M640 309c38-25 92-23 144 0v8H640Z" fill="#95808F"/>
+                  <g>
+                    <rect x="548" y="284" width="40" height="33" fill="#C99582"/>
+                    <path d="M542 285 568 263 594 285Z" fill="#A66E63"/>
+                    <rect x="564" y="296" width="9" height="11" rx="1.5" fill="#FFE1A0"/>
+                    <rect x="600" y="290" width="30" height="27" fill="#CF9C89"/>
+                    <path d="M596 291 615 273 634 291Z" fill="#A66E63"/>
+                    <rect x="610" y="298" width="7" height="9" fill="#FFE1A0"/>
+                    <rect x="690" y="286" width="42" height="31" fill="#C89482"/>
+                    <path d="M684 287 711 265 738 287Z" fill="#A66E63"/>
+                    <rect x="708" y="299" width="9" height="11" fill="#FFE1A0"/>
+                    <circle cx="646" cy="300" r="16" fill="#7D7B8F"/>
+                    <rect x="643" y="309" width="6" height="8" fill="#6B6274"/>
+                    <circle cx="748" cy="288" r="17" fill="#82798A"/>
+                    <rect x="745" y="300" width="6" height="17" fill="#6B6274"/>
+                  </g>
+                </g>
+
+                <g class="sky sky-night" style="display:none">
+                  <rect x="516" y="74" width="268" height="243" fill="url(#skyNight)"/>
+                  <circle cx="722" cy="132" r="44" fill="#FFE9AC" opacity=".15"/>
+                  <circle cx="722" cy="132" r="25" fill="#FFE9AC"/>
+                  <g fill="#FFE9AC">
+                    <circle class="star" cx="540" cy="102" r="1.8"/>
+                    <circle class="star" cx="566" cy="150" r="1.4" style="animation-delay:.6s"/>
+                    <circle class="star" cx="594" cy="96" r="1.6" style="animation-delay:1.4s"/>
+                    <circle class="star" cx="612" cy="128" r="1.2" style="animation-delay:.2s"/>
+                    <circle class="star" cx="650" cy="104" r="1.8" style="animation-delay:2s"/>
+                    <circle class="star" cx="672" cy="150" r="1.2" style="animation-delay:1.1s"/>
+                    <circle class="star" cx="702" cy="98" r="1.5" style="animation-delay:.4s"/>
+                    <circle class="star" cx="756" cy="112" r="1.7" style="animation-delay:2.4s"/>
+                    <circle class="star" cx="768" cy="168" r="1.4" style="animation-delay:1.6s"/>
+                    <circle class="star" cx="636" cy="188" r="1.3" style="animation-delay:2.8s"/>
+                    <circle class="star" cx="560" cy="200" r="1.5" style="animation-delay:1.9s"/>
+                    <circle class="star" cx="690" cy="200" r="1.2" style="animation-delay:.9s"/>
+                  </g>
+                  <g fill="#5A6B85" opacity=".4">
+                    <ellipse cx="590" cy="176" rx="40" ry="9"/>
+                    <ellipse cx="612" cy="168" rx="20" ry="12"/>
+                  </g>
+                  <path d="M516 305c44-27 90-27 134 0H516Z" fill="#35455F"/>
+                  <path d="M640 309c38-25 92-23 144 0v8H640Z" fill="#2E3C55"/>
+                  <g>
+                    <rect x="548" y="284" width="40" height="33" fill="#2A364C"/>
+                    <path d="M542 285 568 263 594 285Z" fill="#242F42"/>
+                    <rect x="566" y="296" width="8" height="10" rx="1.5" fill="#FFDD92"/>
+                    <rect x="600" y="290" width="30" height="27" fill="#283349"/>
+                    <path d="M596 291 615 273 634 291Z" fill="#242F42"/>
+                    <rect x="610" y="298" width="7" height="9" fill="#FFDD92"/>
+                    <rect x="690" y="286" width="42" height="31" fill="#2B374D"/>
+                    <path d="M684 287 711 265 738 287Z" fill="#242F42"/>
+                    <rect x="708" y="299" width="9" height="11" fill="#FFDD92"/>
+                    <circle cx="646" cy="300" r="16" fill="#2C3A50"/>
+                    <rect x="643" y="309" width="6" height="8" fill="#253145"/>
+                    <circle cx="748" cy="288" r="17" fill="#2B394F"/>
+                    <rect x="745" y="300" width="6" height="17" fill="#253145"/>
+                  </g>
+                </g>
+
+                <g class="rain-layer" style="display:none">
+                  <rect x="516" y="74" width="268" height="243" fill="#5D6E80" opacity=".2"/>
+                  <rect class="rain-sheet" x="516" y="38" width="268" height="315" fill="url(#rainPat)"/>
+                </g>
+              </g>
+
+              <rect x="644" y="74" width="8" height="243" fill="#C99B72"/>
+              <rect x="516" y="190" width="268" height="8" fill="#C99B72"/>
+
+              <!-- curtains -->
+              <path d="M468 46 H538 C533 112 541 184 535 246 C531 296 537 326 535 356 H477 C481 322 471 272 475 212 C479 152 470 102 468 46 Z" fill="#A9C0A4"/>
+              <path d="M486 58C482 140 490 250 486 344M508 58C512 130 502 250 510 344" stroke="#8FA98C" stroke-width="3" fill="none" stroke-linecap="round" opacity=".65"/>
+              <path d="M762 46 H832 C830 102 821 152 825 212 C829 272 819 322 823 356 H765 C763 326 769 296 765 246 C759 184 767 112 762 46 Z" fill="#A9C0A4"/>
+              <path d="M782 58C778 140 786 250 782 344M804 58C808 130 798 250 806 344" stroke="#8FA98C" stroke-width="3" fill="none" stroke-linecap="round" opacity=".65"/>
+              <rect x="440" y="40" width="420" height="8" rx="4" fill="#B98A62"/>
+              <circle cx="440" cy="44" r="8" fill="#C99B72"/>
+              <circle cx="860" cy="44" r="8" fill="#C99B72"/>
+
+              <!-- sill -->
+              <rect x="478" y="338" width="344" height="8" rx="4" fill="#6B5647" opacity=".10"/>
+              <rect x="474" y="322" width="352" height="20" rx="9" fill="#D9B48F"/>
+              <rect x="474" y="338" width="352" height="4" rx="2" fill="#B98A62" opacity=".45"/>
+              <g>
+                <rect x="552" y="302" width="26" height="20" rx="6" fill="#D98C6C"/>
+                <rect x="549" y="298" width="32" height="7" rx="3.5" fill="#E39A7B"/>
+                <path d="M565 300c-10-8-14-17-10-27 9 5 13 15 10 27Z" fill="#8FAF8B"/>
+                <path d="M565 300c10-8 14-17 10-27-9 5-13 15-10 27Z" fill="#A9C0A4"/>
+                <path d="M565 300c-2-11-1-19 0-24 2 6 3 13 0 24Z" fill="#7FA37F"/>
+                <rect x="736" y="303" width="20" height="19" rx="6" fill="#FFF7EB"/>
+                <ellipse cx="746" cy="304" rx="8" ry="2.6" fill="#F3C978"/>
+                <ellipse class="flame" cx="746" cy="294" rx="4" ry="7" fill="#F3C978"/>
+              </g>
+            </g>
+
+            <!-- string lights -->
+            <g class="string-lights">
+              <path d="M24 78Q140 122 262 90T478 72" fill="none" stroke="#C99B72" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+              <g stroke="#C99B72" stroke-width="2" stroke-linecap="round">
+                <line x1="72" y1="96" x2="72" y2="105"/>
+                <line x1="126" y1="104" x2="126" y2="113"/>
+                <line x1="180" y1="101" x2="180" y2="110"/>
+                <line x1="234" y1="92" x2="234" y2="101"/>
+                <line x1="288" y1="82" x2="288" y2="91"/>
+                <line x1="342" y1="75" x2="342" y2="84"/>
+                <line x1="396" y1="72" x2="396" y2="81"/>
+                <line x1="450" y1="73" x2="450" y2="82"/>
+              </g>
+              <g fill="#FFE3A0" stroke="#E4B35F" stroke-width="1.5">
+                <circle class="bulb" cx="72" cy="111" r="5.5"/>
+                <circle class="bulb" cx="126" cy="119" r="5.5"/>
+                <circle class="bulb" cx="180" cy="116" r="5.5"/>
+                <circle class="bulb" cx="234" cy="107" r="5.5"/>
+                <circle class="bulb" cx="288" cy="97" r="5.5"/>
+                <circle class="bulb" cx="342" cy="90" r="5.5"/>
+                <circle class="bulb" cx="396" cy="87" r="5.5"/>
+                <circle class="bulb" cx="450" cy="88" r="5.5"/>
+              </g>
+            </g>
+
+            <!-- wall frames -->
+            <g>
+              <rect x="228" y="112" width="106" height="136" rx="8" fill="#C99B72"/>
+              <rect x="238" y="122" width="86" height="116" rx="4" fill="#FBF4E7"/>
+              <circle cx="304" cy="148" r="10" fill="#F3C978"/>
+              <path d="M282 226C280 192 280 164 282 144" stroke="#7C9C7D" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <ellipse cx="267" cy="170" rx="13" ry="7" transform="rotate(-38 267 170)" fill="#A9C0A4"/>
+              <ellipse cx="297" cy="188" rx="13" ry="7" transform="rotate(38 297 188)" fill="#8FAF8B"/>
+              <ellipse cx="268" cy="202" rx="12" ry="6.5" transform="rotate(-40 268 202)" fill="#8FAF8B"/>
+            </g>
+            <g>
+              <rect x="362" y="142" width="78" height="96" rx="8" fill="#B98A62"/>
+              <rect x="370" y="150" width="62" height="80" rx="4" fill="#FBF4E7"/>
+              <circle cx="401" cy="178" r="14" fill="#F3C978"/>
+              <path d="M372 222c10-12 22-16 34-8 8 5 14 5 24 1v15H372Z" fill="#9DB89A"/>
+            </g>
+
+            <!-- light & weather overlays -->
+            <rect class="wash wash-dusk" style="opacity:0;mix-blend-mode:multiply" x="0" y="0" width="1000" height="620" fill="#E9A075"/>
+            <rect class="wash wash-night" style="opacity:0;mix-blend-mode:multiply" x="0" y="0" width="1000" height="620" fill="#2B3A56"/>
+            <g class="lamp-glow" aria-hidden="true" style="opacity:0">
+              <circle cx="800" cy="250" r="300" fill="url(#lampGlow)"/>
+            </g>
+          </svg>

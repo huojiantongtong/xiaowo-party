@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="小窝">
+  <rect x="4" y="4" width="88" height="88" rx="30" fill="#E68A63"/>
+  <rect x="20" y="20" width="56" height="56" rx="18" fill="#FFF7EB"/>
+  <path d="M48 20v56M20 48h56" stroke="#E68A63" stroke-width="5"/>
+  <circle cx="62" cy="35" r="6" fill="#F3C978"/>
+  <path d="M36 68c-7 0-12-5-12-11 7-1 12 3 12 11Z" fill="#9DB89A"/>
+</svg>

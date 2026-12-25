@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 440" role="img" aria-label="暖光落地灯">
+  <ellipse cx="120" cy="416" rx="70" ry="12" fill="#6B5647" opacity=".10"/>
+  <ellipse cx="120" cy="404" rx="52" ry="12" fill="#8A6347"/>
+  <rect x="114" y="150" width="12" height="252" rx="6" fill="#9A7252"/>
+  <path d="M74 64h92l36 110a10 10 0 0 1-9 14H47a10 10 0 0 1-9-14L74 64Z" fill="#F4D49B"/>
+  <path d="M88 72l-22 106M104 72l-10 108M120 72v110M136 72l10 108M152 72l22 106" stroke="#E5B873" stroke-width="3" fill="none" opacity=".65" stroke-linecap="round"/>
+  <rect x="70" y="52" width="100" height="16" rx="8" fill="#E9BE7C"/>
+  <path d="M60 178h120" stroke="#E9BE7C" stroke-width="6" stroke-linecap="round"/>
+</svg>

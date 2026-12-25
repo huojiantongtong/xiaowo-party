@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="星星">
+  <path d="M32 6.8l7.5 16.2 17.8 1.7-13.4 11.7 4 17.4L32 45.5 15.9 53.8l4-17.4L6.5 24.7l17.8-1.7L32 6.8Z" fill="#F3C978"/>
+  <path d="M32 15.4l4.4 9.5 10.5.9-8 6.9 2.4 10.1L32 37.8l-9.3 5 2.4-10.1-8-6.9 10.5-.9L32 15.4Z" fill="#FFE7AF" opacity=".72"/>
+  <path d="M22.8 19.6c2.2-4 5.8-6 9.6-6" fill="none" stroke="#FFF4D8" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

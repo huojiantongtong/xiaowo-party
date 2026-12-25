@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="边几、书与热茶">
+  <ellipse cx="160" cy="286" rx="112" ry="14" fill="#6B5647" opacity=".10"/>
+  <rect x="86" y="160" width="14" height="112" rx="7" fill="#8A6347"/>
+  <rect x="220" y="160" width="14" height="112" rx="7" fill="#8A6347"/>
+  <rect x="153" y="160" width="14" height="112" rx="7" fill="#8A6347"/>
+  <path d="M48 138a112 26 0 0 0 224 0v20a112 26 0 0 1-224 0Z" fill="#B98A62"/>
+  <ellipse cx="160" cy="138" rx="112" ry="26" fill="#D3A87F"/>
+  <g transform="rotate(-4 143 116)">
+    <rect x="88" y="108" width="100" height="16" rx="4" fill="#7C9C7D"/>
+    <rect x="96" y="94" width="88" height="14" rx="4" fill="#F3C978"/>
+    <rect x="101" y="80" width="78" height="14" rx="4" fill="#E68A63"/>
+  </g>
+  <path d="M260 102c14 0 14 18 0 18" fill="none" stroke="#FFF7EB" stroke-width="7" stroke-linecap="round"/>
+  <rect x="222" y="88" width="40" height="42" rx="12" fill="#FFF7EB"/>
+  <ellipse cx="242" cy="91" rx="16" ry="5" fill="#C99B72"/>
+  <path d="M234 78c-4-6 4-9 0-15M246 78c-4-6 4-9 0-15" stroke="#D8C3AA" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M70 138c-4 0-6 3-6 6M78 140c-4 2-6 5-6 9" stroke="#C99B72" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".6"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" role="img" aria-label="太阳花小毯">
+  <ellipse cx="280" cy="155" rx="258" ry="113" fill="#DEAA60"/>
+  <ellipse cx="280" cy="148" rx="238" ry="98" fill="#F9E3AE"/>
+  <ellipse cx="280" cy="148" rx="222" ry="87" fill="none" stroke="#E8BC76" stroke-width="4" stroke-dasharray="3 10" stroke-linecap="round"/>
+  <g transform="translate(280 148)">
+    <g fill="#FBEFC9">
+      <ellipse cx="0" cy="-48" rx="17" ry="38" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-48" rx="17" ry="38" transform="rotate(30)"/>
+      <ellipse cx="0" cy="-48" rx="17" ry="38" transform="rotate(60)"/>
+      <ellipse cx="0" cy="-48" rx="17" ry="38" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-48" rx="17" ry="38" transform="rotate(120)"/>
+      <ellipse cx="0" cy="-48" rx="17" ry="38" transform="rotate(150)"/>
+      <ellipse cx="0" cy="-48" rx="17" ry="38" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-48" rx="17" ry="38" transform="rotate(210)"/>
+      <ellipse cx="0" cy="-48" rx="17" ry="38" transform="rotate(240)"/>
+      <ellipse cx="0" cy="-48" rx="17" ry="38" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-48" rx="17" ry="38" transform="rotate(300)"/>
+      <ellipse cx="0" cy="-48" rx="17" ry="38" transform="rotate(330)"/>
+    </g>
+    <circle r="34" fill="#EBA64D"/>
+    <circle r="24" fill="#F6CB7C"/>
+    <circle cx="-8" cy="-7" r="3" fill="#B87532"/>
+    <circle cx="8" cy="-7" r="3" fill="#B87532"/>
+    <path d="M-10 8c7 8 14 8 20 0" fill="none" stroke="#B87532" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+  <path d="M27 151c17-56 96-108 253-109 157 1 236 53 253 109" fill="none" stroke="#F3CC8C" stroke-width="3" opacity=".6"/>
+  <g stroke="#E9BC76" stroke-width="3" stroke-linecap="round" opacity=".75">
+    <path d="M28 151l-16-10M31 132l-18-10M39 114l-16-10M52 98l-14-11M68 85l-11-12M88 74l-9-13M286 42v-16M329 43v-16M380 48v-16" transform="translate(18 400) scale(.64)"/>
+  </g>
+</svg>

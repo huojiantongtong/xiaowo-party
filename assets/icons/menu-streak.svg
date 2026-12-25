@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="连续奖励">
+  <rect x="16" y="20" width="64" height="64" rx="15" fill="#FFF7EB"/>
+  <path d="M16 35c0-8.3 6.7-15 15-15h34c8.3 0 15 6.7 15 15v5H16v-5Z" fill="#F2B48F"/>
+  <rect x="30" y="9" width="9" height="20" rx="4.5" fill="#D2744E"/>
+  <rect x="57" y="9" width="9" height="20" rx="4.5" fill="#D2744E"/>
+  <path d="M48 40l6.2 12.5 13.8 2-10 9.7 2.4 13.8L48 71.5l-12.4 6.5 2.4-13.8-10-9.7 13.8-2L48 40Z" fill="#F3C978"/>
+  <path d="M74 22l1.6 4.4 4.4 1.6-4.4 1.6L74 34l-1.6-4.4L68 28l4.4-1.6L74 22Z" fill="#FFF7EB"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="小游戏">
+  <path d="M29 31h38c11 0 18 9 19.5 21l1.2 9.8c1.1 9.7-8 14.6-15.3 8.5L63 62H33l-9.4 8.3C16.3 75.4 7.2 70.5 8.3 60.8L9.5 51C11 39 18 31 29 31Z" fill="#9DB89A"/>
+  <path d="M30 44h12M36 38v12" stroke="#FFF7EB" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="61" cy="42" r="4" fill="#E98B7C"/>
+  <circle cx="70" cy="50" r="4" fill="#F3C978"/>
+  <circle cx="52" cy="50" r="4" fill="#FFF7EB" opacity=".9"/>
+  <path d="M76 23l1.5 4.2 4.3 1.5-4.3 1.5L76 34.5l-1.5-4.3-4.3-1.5 4.3-1.5L76 23Z" fill="#F3C978"/>
+  <path d="M17 23l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3Z" fill="#E68A63" opacity=".9"/>
+</svg>
